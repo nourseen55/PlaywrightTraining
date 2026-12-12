@@ -17,7 +17,7 @@ test('Complete Add to Cart Flow', async ({ page }) => {
     await loginPage.login('standard_user', 'secret_sauce');
 
     // Add Product
-    await productsPage.addProductToCart();
+    await productsPage.addProductToCart('Sauce Labs Backpack');
 
     // Verify Cart Badge
     await expect(productsPage.cartBadge).toHaveText('1');
